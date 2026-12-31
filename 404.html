@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chibzuit</title>
+<script>
+  // Linkul scris cu alte litere mari sau mici (sau cel vechi) duce la adresa corectă a aplicației
+  var cale = location.pathname.split("/");
+  var nume = (cale[1] || "").toLowerCase();
+  if (cale[1] !== "Chibzuit" && (nume === "chibzuit" || nume === "app-buget-mancare")) {
+    cale[1] = "Chibzuit";
+    if (cale.length === 2) cale.push("");
+    location.replace(cale.join("/") + location.search + location.hash);
+  }
+</script>
+</head>
+<body>
+<p>Pagina nu există. <a href="/Chibzuit/">Deschide Chibzuit</a></p>
+</body>
+</html>
